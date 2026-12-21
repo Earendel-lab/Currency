@@ -1,0 +1,7 @@
+﻿name = "curency"
+pages_build_output_dir = "."
+compatibility_date = "2026-12-21"
+
+[[kv_namespaces]]
+binding = "RATES_KV"
+id = "62ac4190c62148069ce75c76ae8a7cf1"
