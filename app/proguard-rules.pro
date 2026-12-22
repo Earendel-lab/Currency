@@ -1,0 +1,1 @@
+-keep class com.earendel.currency.work.RatesSyncWorker { *; }

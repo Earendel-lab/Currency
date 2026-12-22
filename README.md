@@ -1,66 +1,76 @@
 # 📱 **[Currency](https://curency.pages.dev/)**
 
-> **Simple. Minimal. Precise.** A currency converter inspired by the structural aesthetics of **Nothing OS**.
+> **Simple. Minimal. Precise.** A currency converter inspired by the structural aesthetics of **Nothing OS**, for Android and the web.
 
 [<img height="80" alt="Get it on GitHub" src="./.github/assets/get-it-on-github.png" />](https://github.com/Earendel-lab/Currency/releases)
 
 ---
 
-##  **Key Features**
+## **Key Features**
 
-* **Locked UI**: Layout elements are **fixed** to prevent shrinking during large calculations. 
-* **Custom Keypad**: Built-in **numeric keypad** designed for one-handed mobile use. 
-* **Smart Memory**: Automatically remembers your **last used currencies** and **selected theme**. 
-* **Searchable Picker**: Quickly filter through **hundreds of global currencies**. 
-* **Quick Swap**: One-tap **currency reversal** (⇅) with smooth **rotation animations**. 
-* **Visual Icons**: Professional **SVG icons** used throughout for a sharp, clean look. 
-* **Dual Themes**: Instant toggle between **Dark Mode** and **Light Mode**. 
-<img width="987" height="1029" alt="Screenshot_20260108-111607 (1) (1) (1)" src="https://github.com/user-attachments/assets/9973e5c5-546d-4e0d-9287-d91d867c0bdc" />
----
-
-##  **Changelog**
-
-* **Typography**: Integrated a refined **Serif font** for a premium, structured feel. 
-* **Button Design**: Updated all buttons with a **rounded aesthetic**. 
-* **UI Cleanup**: Removed the **Live Sync** pulse for a cleaner, more static look. 
-* **Color Palette**: Adjusted the signature **red accents** to a deeper, **darker tone**. 
-* **Animations**: Added fluid motion to the **sync** and **flip** buttons. 
-* **Stability**: UI elements now stay **static** regardless of input length. 
-* **Theme Persistence**: Added new memory to remember your **last used theme**. 
+* **Searchable picker**: Hundreds of currencies with favourites, instant search.
+* **Quick swap**: One tap reversal.
+* **Display control**: Choose automatic, 0, 2 or 4 decimals and device, international or Indian digit grouping.
+* **Live and offline**: Rates come from a live endpoint with a GitHub mirror fallback, and the last rates stay available offline.
+* **Auto, light and dark themes**: Follows your system or stays where you set it.
+* **Private**: No accounts, no tracking. Every setting stays on your device.
 
 ---
 
-## 🛠️ **Technical Specs**
+## **Web App**
 
-* **Language**: Pure **HTML5**, CSS3, and Vanilla JavaScript. 
-* **API**: Powered by **Openexchangerates api**. 🌐
-* **Responsiveness**: Optimized for notches and home bars using **Safe Area Insets**. 
+The website at **[curency.pages.dev](https://curency.pages.dev/)** uses the same conversion logic as the Android app and installs as a PWA.
+
+
+| Key | Action |
+| --- | --- |
+| `0-9` `.` | Type the amount |
+| `Backspace` / `Delete` | Delete before or after the cursor |
+| `←` `→` `Home` `End` | Move the cursor |
+| `Esc` or `Ctrl+Backspace` | Clear the amount |
+| `S` | Swap currencies |
+| `F` / `T` | Pick the From or To currency |
+| `Enter` or `Ctrl+C` | Copy the result |
+| `Ctrl+V` | Paste an amount |
+| `R` | Refresh rates |
+| `Ctrl+,` | Open settings |
+
+In the currency picker, type to search, use `↑` `↓` to move, `Enter` to choose and `Esc` to close.
 
 ---
 
-##  **About the Project**
+## **Project Layout**
 
-**Currency** focuses on **structural minimalism**. By stripping away complex menus, it provides a fast, "conversion-first" experience. The design uses **Nothing style** and a clean **monochrome** layout to stay out of your way.
-
----
-
-##  **Credits**
-
-* **Developer**: Built with ❤️.
-* **Rates**: Real-time data provided by Openexchangerates API
-* **Automation**: Uses GitHub Actions to refresh exchange rates every 60 minutes automatically.
+| Path | Purpose |
+| --- | --- |
+| `app/` | Android app, Kotlin and Jetpack Compose |
+| `index.html`, `sw.js`, `manifest.json`, `fonts/`, `icon*.png` | The website |
+| `functions/api/rates.js` | Cloudflare Pages function serving cached live rates |
+| `rates.json`, `currencies.json` | Latest rates, refreshed hourly by GitHub Actions |
 
 ---
 
-## ⚠️ **Disclaimer**
+## **Technical Specs**
 
-* **Accuracy**: While we use live data, rates are for **informational purposes only**. 
-* **Privacy**: This app **does not** collect any personal data. All settings are stored locally. 
+* **Android**: Kotlin, Jetpack Compose, DataStore, WorkManager. R8 optimised release builds.
+* **Web**: Plain HTML, CSS and JavaScript 
+* **Fonts**: Geist for text and NType 82 for numbers.
+* **Rates**: [Open Exchange Rates](https://openexchangerates.org/)
+
+---
+
+## **Disclaimer**
+
+* **Accuracy**: Rates are for informational purposes only.
+* **Privacy**: The app and website do not collect any personal data.
+
 ---
 
 ### 📄 **License**
 
-This project is open-source. Feel free to fork, tweak, and make it your own!
+Currency is free software released under the **[GNU General Public License v3.0](./LICENSE)**. You can use, study, share and modify it, and any version you distribute must stay under the same license with its source available.
+
+The Geist font is licensed under the SIL Open Font License. Exchange rate data is provided by Open Exchange Rates under [their terms](https://openexchangerates.org/terms).
 
 ## Star History
 
