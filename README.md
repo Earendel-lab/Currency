@@ -1,3 +1,7 @@
+<img width="1920" height="1536" alt="image 1" src="https://github.com/user-attachments/assets/121d97ac-b4c6-4665-b710-afa4fbbd5f8d" />
+
+
+
 # 📱 **[Currency](https://curency.pages.dev/)**
 
 > **Simple. Minimal. Precise.** A currency converter inspired by the structural aesthetics of **Nothing OS**, for Android and the web.
